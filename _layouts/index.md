@@ -19,6 +19,7 @@ consistent and collaborative research practices.
 ### Methodological resources
 
 - [Data Extraction Codebook](codebook.html)
+- [Evaluation Confidence Assessment](critical-appraisal.html)
 
 ### Project information
 
