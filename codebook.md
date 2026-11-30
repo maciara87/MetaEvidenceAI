@@ -29,15 +29,13 @@ The registry is not intended to reproduce every detail of an evaluation or to de
 
 | Field | Instructions |
 | --- | --- |
-| Short Title | First author surname and year; use a suffix if needed to distinguish different reports. |
+| Short Title | First author surname and year; Where the same author has multiple publications in the same year, add a letter to distinguish them (e.g. Smith 2025a and Smith 2025b). |
 | Title | Full title as published. |
 | Original Source Link | DOI link where available, otherwise a stable link to the report. |
-| Publication Date | Date of the version being extracted; do not invent a day or month when only the year is known. |
+| Publication Date | Record the publication date of the version being extracted. If only the month and year are reported, use the first day of that month. If only the year is reported, use 1 January of that year. Prioritise the first online publication date over the journal issue date. |
 | Source Type | Journal article; Preprint; Conference material; Protocol; Other; Unclear. Use Protocol for reports of planned methods without results, regardless of publication venue. |
 | Publication Status | Published; Preprint; Submitted; Unpublished; Unclear. Do not infer peer review from publication status. |
 | Linked AI Tools | Select all evaluated tools from the tools table. Use the name given in the source and flag missing tool records. |
-
-Suggested administrative metadata, not additional research extraction: extraction status, extractor initials, date checked, and shared evaluation ID for related reports. Summary input is automatically generated, not manually extracted.
 
 ## B. Describe the evaluation (about 4 minutes)
 
@@ -89,7 +87,7 @@ For overlapping designs, use Within-review evaluation for an embedded study; oth
 | No comparator | Descriptive evaluation without a comparison or benchmark, as established from the methods. |
 | Unclear | Comparator is not sufficiently described. |
 
-If both human judgement and manual workflow are used for different outcomes, select both. Record specific comparator details in Aim and evaluation methods (e.g. two independent reviewers with adjudication; published review decisions; GPT-4 compared with Claude). If authors call a comparator a gold standard, report that wording without assuming it is error-free. A comparator is not necessary for every research question.
+If both human judgement and manual workflow are used for different outcomes, select both. Record specific comparator details in Aim and evaluation methods (e.g. two independent reviewers with adjudication; published review decisions; GPT-4 compared with Claude). If authors call a comparator a gold standard, report that wording without assuming it is error-free. A comparator is not necessary for every evaluation.
 
 ### 4. Aim and evaluation methods
 
@@ -102,7 +100,7 @@ Suggested format: *Assessed [tool/task] using [data and scope]. Compared [tool/w
 
 Do not repeat the full methods section. If critical context is absent, state it briefly.
 
-### 5. Tool/model version and testing date (new)
+### 5. Tool/model version and testing date
 
 **Short free text.** Record the exact feature, software or model version and when it was tested, as reported. Distinguish the testing date from publication date. If different tools were used, identify each. Example: *Claude 2; testing date not stated.* Do not substitute a current model version for an older one.
 
@@ -120,7 +118,7 @@ Prioritise recall for study identification or screening, accuracy and consequent
 
 ## D. Record transparency and interests (about 2 minutes)
 
-### 8. Evaluation independence (new)
+### 8. Evaluation independence
 
 **Single select.** Consider the relationship to the evaluated tool, not simply whether the study has funding.
 
@@ -135,7 +133,7 @@ Where developer involvement and support both apply, select Developer involvement
 
 ### 9. Funding and competing interests
 
-**Short free text.** Combine the existing Commercial Influences, Funding Sources and Conflicts of Interest fields into one structured note:
+**Short free text.** 
 
 - Funding: [source; none declared; or Not stated].
 - Interests: [relevant financial or non-financial interests; none declared; or Not stated].
@@ -156,8 +154,6 @@ Include relevant funder roles if described. Preserve distinctions between none d
 | Methods clearly described | Sufficient detail is provided to understand the main evaluation procedure. This is a reviewer classification, not proof of reproducibility. |
 | Funding / interests disclosed | A funding or competing interests statement is provided; note omissions in the disclosure field. |
 | None identified | None of these measures can be identified in the materials examined. Select alone. |
-
-An explicit statement that data are unavailable is not a positive availability measure. Record such restrictions in the appraisal summary if important. A protocol is not necessarily prospectively registered. Do not label an evaluation reproducible solely because code or data are shared.
 
 ## E. Appraise and check (about 4 minutes)
 
