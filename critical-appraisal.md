@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Evaluation Confidence Assessment
