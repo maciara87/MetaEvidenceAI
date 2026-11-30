@@ -6,7 +6,7 @@ title: Data Extraction Codebook
 # Data Extraction Codebook
 
 **AI Tools in Evidence Synthesis: Evaluation Tracker**  
-**Version:** 0.1 (proposed draft)  
+**Version:** 0.1 
 **Project:** MetaEvidenceAI
 
 ## Purpose
