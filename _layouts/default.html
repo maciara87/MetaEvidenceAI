@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | MetaEvidenceAI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #2A3753;
+      background: linear-gradient(135deg, #F9F9F8, #D2DADF);
+      margin: 0;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #2A3753;
+      color: white;
+      padding: 20px 6%;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 50px 30px;
+    }
+
+    h1, h2, h3 {
+      color: #2A3753;
+      line-height: 1.4;
+    }
+
+    h1 { font-weight: 700; }
+
+    a { color: #2A3753; }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      background: #F9F9F8;
+    }
+
+    th, td {
+      border: 1px solid #BFCBD3;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #2A3753;
+      color: white;
+    }
+
+    footer {
+      border-top: 1px solid #BFCBD3;
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="{{ '/' | relative_url }}">MetaEvidenceAI | Documentation</a>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <a href="https://metaevidenceai.com">
+      MetaEvidenceAI
+    </a>
+    | Independent research initiative
+  </footer>
+</body>
+</html>
