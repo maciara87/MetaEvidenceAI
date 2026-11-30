@@ -11,20 +11,19 @@ title: Data Extraction Codebook
 
 ## Purpose
 
-This codebook provides a brief, standardised approach to extracting information from evaluations of AI tools used in evidence synthesis. It is informed by RAISE guidance and is intended for human contributors and AI-assisted extraction. Reviewers should aim to complete a straightforward evaluation in 15 minutes or less. Complex studies may require additional time or referral to the project lead.
+This codebook provides a brief, standardised approach to extracting information from evaluations of AI tools used in evidence synthesis. It is informed by RAISE guidance and is intended for human contributors and AI-assisted extraction. Reviewers should aim to complete a straightforward evaluation in 15 minutes or less. Complex studies may require additional time or referral to Ciara.
 
 The registry is not intended to reproduce every detail of an evaluation or to determine whether a tool is suitable for every review.
 
 ## General rules
 
-- Use the article and any supplied supplementary materials or protocol. Do not use outside knowledge to fill gaps. Bibliographic information may be taken from the supplied publication record.
-- Extract reported facts accurately. Apply the categories defined below; do not invent missing facts. Methodological judgements belong in the quality assessment summary.
-- Use **Not stated** when information is not reported in the materials examined; **Unclear** when there is insufficient information to classify; **Not applicable** when an item does not apply. Do not interpret silence as evidence of absence. Leave unassessed fields blank and mark extraction as pending.
-- Prefer the results and methods to claims in the abstract or discussion. Do not overstate positive or negative findings. Report units, denominators and the task to which numerical findings relate when available.
-- Record each publication separately if necessary, but link related protocols, preprints and final reports using a shared evaluation ID when available. Do not count these as separate evaluations unless they actually report distinct evaluations.
-- If a report evaluates multiple tools or tasks, select all relevant tools and tasks. Identify which tool/task each result or comparator refers to. If findings cannot be fairly represented in one record, flag for review.
-- For protocols without results, extract planned methods and disclosures, explicitly label these as planned, record results as Not applicable – protocol without results, and leave the confidence rating unrated (0 if the interface requires it).
-- Where AI assists extraction, the human contributor checks classifications, factual details and all key figures against the source before submission. Flag difficult cases rather than guessing.
+- Use the article and any supplied supplementary materials or protocol. Do not use outside knowledge to fill gaps. 
+- Extract reported facts accurately.
+- Use **Not stated** when information is not reported in the materials examined; **Unclear** when the information provided is insufficient to assign a category; and **Not applicable** when an item is not relevant to the evaluation. Do not assume that a method or procedure was not undertaken simply because it was not reported. Leave fields that have not yet been assessed blank and mark the extraction as pending.
+- Prioritise information reported in the methods and results sections. Describe findings accurately without overstating the strengths or weaknesses of the AI tool. When reporting numerical results, include what was measured, the number of items assessed and the relevant evidence synthesis task, where reported.
+- If a report evaluates multiple tools or tasks, select all relevant tools and tasks. Identify which tool/task each result or comparator refers to. If findings cannot be fairly represented in one record, flag to Ciara for review.
+- For protocols without results, extract planned methods and disclosures, explicitly label these as planned, record results as Not applicable – protocol without results, and leave the confidence rating unrated.
+- Where AI assists extraction, the human contributor checks classifications, factual details and all key figures against the source before submission. 
 
 ## A. Identify the report (about 2 minutes)
 
