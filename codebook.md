@@ -11,15 +11,14 @@ title: Data Extraction Codebook
 
 ## Purpose
 
-This codebook provides a brief, standardised approach to extracting information from evaluations of AI tools used in evidence synthesis. It is informed by RAISE guidance and is intended for human contributors and AI-assisted extraction. Reviewers should aim to complete a straightforward evaluation in 15 minutes or less. Complex studies may require additional time or referral to Ciara.
-
-The registry is not intended to reproduce every detail of an evaluation or to determine whether a tool is suitable for every review.
+This codebook provides a standardised approach to extracting information from evaluations of AI tools used in evidence synthesis. It is informed by RAISE guidance and is intended for human contributors and AI-assisted extraction. Human reviewers should aim to complete a straightforward evaluation in 15 minutes or less. Complex studies may require additional time or referral to Ciara.
 
 ## General rules
 
-- Use the article and any supplied supplementary materials or protocol. Do not use outside knowledge to fill gaps. 
+- Use the article and any supplied supplementary materials or protocol. 
 - Extract reported facts accurately.
-- Use **Not stated** when information is not reported in the materials examined; **Unclear** when the information provided is insufficient to assign a category; and **Not applicable** when an item is not relevant to the evaluation. Do not assume that a method or procedure was not undertaken simply because it was not reported. Leave fields that have not yet been assessed blank and mark the extraction as pending.
+- Use **Not stated** when information is not reported in the materials examined; **Unclear** when the information provided is insufficient to assign a category; and **Not applicable** when an item is not relevant to the evaluation. Do not assume that a method or procedure was not undertaken simply because it was not reported.
+- Leave fields that have not yet been assessed blank and mark the extraction as pending.
 - Prioritise information reported in the methods and results sections. Describe findings accurately without overstating the strengths or weaknesses of the AI tool. When reporting numerical results, include what was measured, the number of items assessed and the relevant evidence synthesis task, where reported.
 - If a report evaluates multiple tools or tasks, select all relevant tools and tasks. Identify which tool/task each result or comparator refers to. If findings cannot be fairly represented in one record, flag to Ciara for review.
 - For protocols without results, extract planned methods and disclosures, explicitly label these as planned, record results as Not applicable – protocol without results, and leave the confidence rating unrated.
