@@ -158,7 +158,7 @@ Include relevant funder roles if described. Preserve distinctions between none d
 
 ### 11. Rating
 
-Apply the [Evaluation Confidence Assessment](critical-appraisal.html). Use the six guiding domains to make a brief overall judgement; do not average numerical domain scores.
+Apply the [Evaluation Confidence Assessment](https://maciara87.github.io/MetaEvidenceAI/critical-appraisal.html). Use the six guiding domains to make a brief overall judgement; do not average numerical domain scores.
 
 | Stars | Confidence |
 | --- | --- |
